@@ -4,7 +4,7 @@ description: Identify what to remove, avoid, or stop doing before adding anythin
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.5266
+  version: 1.0.5267
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - via-negativa-reduction
